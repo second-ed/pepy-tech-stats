@@ -3,22 +3,22 @@
 ## python packages
 total downloads: `109761`
 
-yesterday downloads: `70`
+yesterday downloads: `0`
 
-yesterday date: `2026-12-14`
+yesterday date: `2026-12-15`
 
 ### breakdown by package
 | package | total_downloads | yesterday_downloads |
 | --- | --- | --- |
-| repo-mapper-rs | 30918 | 13 |
-| danom | 27907 | 6 |
-| readme-update | 18754 | 2 |
-| class-inspector | 11562 | 1 |
-| io-adapters | 8266 | 24 |
-| headline | 3989 | 6 |
-| spaghettree | 3493 | 2 |
-| papertrail | 2972 | 15 |
-| repo-mapper | 1900 | 1 |
+| repo-mapper-rs | 30918 | 0 |
+| danom | 27907 | 0 |
+| readme-update | 18754 | 0 |
+| class-inspector | 11562 | 0 |
+| io-adapters | 8266 | 0 |
+| headline | 3989 | 0 |
+| spaghettree | 3493 | 0 |
+| papertrail | 2972 | 0 |
+| repo-mapper | 1900 | 0 |
 ::
 
 
