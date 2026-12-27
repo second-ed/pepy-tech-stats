@@ -1,24 +1,24 @@
 # pepy-tech-stats
 
 ## python packages
-total downloads: `112335`
+total downloads: `112715`
 
-yesterday downloads: `141`
+yesterday downloads: `380`
 
-yesterday date: `2026-12-25`
+yesterday date: `2026-12-26`
 
 ### breakdown by package
 | package | total_downloads | yesterday_downloads |
 | --- | --- | --- |
-| repo-mapper-rs | 31737 | 1 |
-| danom | 28486 | 1 |
-| readme-update | 19290 | 113 |
-| class-inspector | 11690 | 16 |
-| io-adapters | 8469 | 1 |
-| headline | 4027 | 1 |
-| spaghettree | 3601 | 0 |
-| papertrail | 3084 | 7 |
-| repo-mapper | 1951 | 1 |
+| repo-mapper-rs | 31932 | 195 |
+| danom | 28583 | 97 |
+| readme-update | 19296 | 6 |
+| class-inspector | 11695 | 5 |
+| io-adapters | 8517 | 48 |
+| headline | 4033 | 6 |
+| spaghettree | 3615 | 14 |
+| papertrail | 3090 | 6 |
+| repo-mapper | 1954 | 3 |
 ::
 
 
